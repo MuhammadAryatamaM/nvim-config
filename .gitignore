@@ -1,0 +1,6 @@
+# Ignore plugin data & cache
+.cache/
+.swap/
+.undo/
+session/
+*.log
